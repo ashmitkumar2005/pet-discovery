@@ -1,0 +1,23 @@
+# PET-Discovery Dependencies
+# Core scanning
+stem>=1.8.1
+scapy>=2.5.0
+dnspython>=2.6.1
+python-nmap>=0.7.1
+requests>=2.31.0
+aiohttp>=3.9.0
+
+# Data processing
+pandas>=2.1.0
+geoip2>=4.8.0
+
+# Visualization
+streamlit>=1.32.0
+folium>=0.16.0
+streamlit-folium>=0.18.0
+plotly>=5.18.0
+
+# Utilities
+rich>=13.7.0
+click>=8.1.7
+tqdm>=4.66.0
